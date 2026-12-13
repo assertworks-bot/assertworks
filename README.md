@@ -1,10 +1,14 @@
-# Assertworks
+<p>
+  <a href="https://assertworks.com">
+    <img src="assets/assertworks-logo.svg" alt="Assertworks" width="360">
+  </a>
+</p>
 
-### Your teams, at their best, with AI working for them.
+# Open source for better software outcomes
+
+**Your teams, at their best, with AI working for them.**
 
 [Website](https://assertworks.com) · [Repositories](https://github.com/assertworks?tab=repositories) · [Contribute](https://github.com/assertworks/.github/blob/main/CONTRIBUTING.md) · [Contact](mailto:contact@assertworks.com)
-
-## Open source for better software outcomes
 
 Assertworks helps product and technology teams connect business strategy to working software. This account is the home for Assertworks open source projects: test-first engineering, quality automation, and practical AI tools.
 
