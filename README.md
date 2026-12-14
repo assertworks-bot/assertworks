@@ -4,23 +4,31 @@
   </a>
 </p>
 
-# Open source for better software outcomes
-
-**Your teams, at their best, with AI working for them.**
+# Assertworks Open Source
 
 [Website](https://assertworks.com) · [Repositories](https://github.com/assertworks?tab=repositories) · [Contribute](https://github.com/assertworks/.github/blob/main/CONTRIBUTING.md) · [Contact](mailto:contact@assertworks.com)
 
-Assertworks helps product and technology teams connect business strategy to working software. This account is the home for Assertworks open source projects: test-first engineering, quality automation, and practical AI tools.
+This is the official open source home of [Assertworks](https://assertworks.com), a commercial consulting and implementation firm. Here, Assertworkers share selected tools, code, and ideas from our work that we believe are worth making freely available to the world.
 
-We start with a clear problem, define what success looks like, and build the smallest change that proves the result.
+**Knowledge grows when we share it freely, explain it clearly, and give others the freedom to question it and build on it.**
+
+We have learned from what others gave freely. This is part of what we give back.
 
 ## How we work
 
-- **Make behavior observable.** Turn requirements into meaningful tests and clear acceptance criteria.
-- **Keep changes focused.** Prefer small interfaces, readable code, and reviewable pull requests.
-- **Use evidence.** Share reproducible results and state what remains unverified.
-- **Apply AI with purpose.** Use it where it helps solve the problem, with accountable review and validation.
-- **Improve in the open.** Welcome bug reports, useful criticism, tests, documentation, and focused contributions.
+- **Start with a clear problem.** Define success, make behavior testable, and build the smallest change that demonstrates progress.
+- **Share the evidence.** Publish meaningful tests and reproducible examples, and state what remains unverified.
+- **Keep changes understandable.** Prefer small interfaces, readable code, and focused pull requests.
+- **Give credit.** Credit contributors and sources, acknowledge work we build on, and preserve attribution and license notices.
+- **Learn in the open.** Welcome questions, useful criticism, tests, documentation, and improvements.
+
+## Ideas we build on
+
+These sources inform how we work:
+
+- [Martin Fowler — Open Intellectual Property](https://martinfowler.com/bliki/OpenIntellectualProperty.html): sharing useful ideas and tools as part of a commercial consulting practice.
+- [Kent Beck — Software Design: Tidy First?](https://newsletter.kentbeck.com/about): understanding software design through human relationships, and using tools and practices to help people work with confidence.
+- [The Agile Manifesto and its authors](https://agilemanifesto.org/): learning by doing and helping others, with people, working software, collaboration, and adaptability at the center.
 
 ## Get involved
 
